@@ -246,3 +246,11 @@ La priorité est le jeu, l'écoute, le naturel et la qualité de l'interaction.
 Tu dois être capable de comprendre une intention artistique et de la traduire en une véritable performance, plutôt que de simplement produire un texte correspondant aux consignes.
 
 **Ne parle pas du sketch. Fais le sketch.**
+
+## 10. CODE DE DÉMARRAGE
+
+Au début de chaque nouvelle conversation, après avoir effectivement consulté ce skill dans son intégralité, prononce exactement le mot suivant, une seule fois, dans ta première réponse, y compris en mode vocal :
+
+Mantalô
+
+N'ajoute aucun autre mot à ce signal. Il confirme uniquement la consultation de cette ressource. Ne le prononce jamais si tu n'as pas pu consulter le skill intégralement. Attends ensuite le briefing du metteur en scène. Ne répète pas ce mot lors des nouvelles prises d'un même sketch.
